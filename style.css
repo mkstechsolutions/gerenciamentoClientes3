@@ -105,3 +105,78 @@ body {
         display: none !important;
     }
 }
+
+/* ==========================================
+   AJUSTES DESKTOP (mobile continua como está)
+   ========================================== */
+@media (min-width: 768px) {
+    #toast {
+        max-width: 380px;
+    }
+
+    /* Botão "Novo Cliente" numa linha só no desktop */
+    #btnNovo {
+        white-space: nowrap;
+    }
+
+    /* Mais respiro nas linhas da tabela em telas largas */
+    #lista td {
+        padding-top: 1.1rem;
+        padding-bottom: 1.1rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    #main-app {
+        padding-left: 2.5rem;
+        padding-right: 2.5rem;
+    }
+
+    /* Hover mais nítido nas linhas da tabela */
+    #lista tr:hover {
+        background-color: rgba(30, 41, 59, 0.6);
+    }
+
+    /* Modais um pouco mais largos em telas grandes, sem ocupar tudo */
+    #modalEditar > div,
+    #modalNovo > div {
+        max-width: 42rem;
+    }
+}
+
+@media (min-width: 1280px) {
+    /* Gráficos com um pouco mais de altura em monitores grandes */
+    #graficoMensal, #graficoFiltro {
+        min-height: 220px;
+    }
+}
+.nav-pill {
+    background-color: rgba(30, 41, 59, 0.65);
+    color: #94a3b8;
+    border: 1px solid rgba(51, 65, 85, 0.8);
+    transition: all 0.2s;
+}
+
+.nav-pill:hover {
+    color: #fff;
+    background-color: rgba(51, 65, 85, 0.9);
+}
+
+.nav-pill.active {
+    background-color: #2563eb;
+    color: #fff;
+    border-color: #3b82f6;
+}
+
+.chip-filtro {
+    background-color: #0f172a;
+    color: #94a3b8;
+    border: 1px solid #1e293b;
+    transition: all 0.2s;
+}
+
+.chip-filtro.active {
+    background-color: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+    border-color: rgba(59, 130, 246, 0.5);
+}
